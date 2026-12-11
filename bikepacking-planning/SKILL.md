@@ -273,7 +273,7 @@ State the verification result (length measured, endpoints OK) beside each GPX
 reference. Treat unverified or failing files the same as a missing GPX.
 7. **Validate the rail bookends.** Confirm departure-city → start and finish →
    return-city train connections, journey times, the resulting travel-day
-   count, and the **6-bike reservation** requirement.
+   count, and the **bike-reservation requirement for the confirmed number of bikes**.
 8. **Balance the stages.** Aim each stage at the **~111 km soft cap** (see
    "Comfortable daily distance"), front-load or back-load lighter days around long
    travel days, and leave slack for sightseeing in the marquee towns. Where a stage
@@ -369,7 +369,7 @@ Deliver a plan containing, in order:
 1. **Summary line** — route name, total km, number of days, rough km/day, and
    net elevation (e.g. "−900 m net, downhill-favoured west→east").
 2. **Rail plan** — departure city → start and finish → return city, journey
-   times, travel-day count, with the 6-bike reservation warning.
+   times, travel-day count, with the bike-reservation warning for the confirmed number of bikes.
 3. **Whole-route elevation profile** — an ASCII profile plus total ascent /
    descent and where the steep sections are; recommended riding direction.
 4. **Stage table** — | Day | From → To | km | Ascent/Descent | Overnight town |
@@ -395,7 +395,7 @@ Write the full plan to a Markdown (`.md`) file, not just inline chat text.
 
 - **File per route.** Create one `.md` file per planned route. Name it
   `<route-slug>-plan.md` (e.g. `drauradweg-plan.md`, `mainradweg-plan.md`).
-- **Location.** Save into the session `files/` folder by default, or a
+- **Location.** Save into the working directory (or the agent's usual output folder) by default, or a
   user-specified directory if given. Tell the user the exact path written. Save
   the generated GPX files in a sibling `<route-slug>-gpx/` folder and reference
   them by relative path from the plan.
